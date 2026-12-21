@@ -2,7 +2,6 @@
   "id": "./",
   "name": "Maison Légume Dalat",
   "short_name": "Maison Légume",
-  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
